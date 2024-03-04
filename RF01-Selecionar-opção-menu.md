@@ -4,7 +4,7 @@ Exibir as opções a serem selecionadas pelo usuário.
 
 ## Descrição
 
-Este requisito é realizado ao inicio do programa ou quando o usuário faz o calculo ou edita o consumo. O usuário deve selecionar uma das opções mostradas para executar uam ação. 
+Este requisito é realizado ao inicio do programa ou quando o usuário faz o calculo ou edita o consumo. O usuário deve selecionar uma das opções mostradas para executar uma ação. 
 
 ## Entradas
 O usuário deve informar um número inteiro entre 1 e 3 , sem quebra de linha, 1-Calcular combustível, 2-Editar Consumo e 3-Sair, em seguida da tecla `<ENTER>` para que seja possível executar uma das ações informadas.
@@ -24,7 +24,7 @@ Ao iniciar o programa, deve ser exibida uma mensagem para o usuário digitar as 
 ## Pré-condição
 
 
-##Pós-condição
+## Pós-condição
 O programa deve entrar em uma das opções selecionas.
 
 ## Efeitos colaterais
