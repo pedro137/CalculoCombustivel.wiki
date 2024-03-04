@@ -8,7 +8,7 @@ Este requisito é realizado quando o usuário seleciona a opção para editar o 
 
 
 ## Origem
-Este requisito é executado quando o usuário seleciona a opção 2Editar Consumo logo ao iniciar o programa.
+Este requisito é executado quando o usuário seleciona a opção 2-Editar Consumo logo ao iniciar o programa.
 
 ## Saída
 
@@ -22,7 +22,7 @@ Ao iniciar o programa, deve ser exibida uma mensagem para o usuário digitar as 
 ## Pré-condição
 Na tela inicial deve ser digitado a opção 2-Editar Consumo.
 
-##Pós-condição
+## Pós-condição
 O programa deve pedir o K/M litro do combustível.
 
 ## Efeitos colaterais
