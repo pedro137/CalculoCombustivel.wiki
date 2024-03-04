@@ -23,7 +23,7 @@ Ao calcular a opção de mais custo beneficio, deve exibir o resultado para o us
 ## Pré-condição
 Deve ser digitado uma opção de tipo carro não flex.
 
-##Pós-condição
+## Pós-condição
 O sistema irá retornar ao menu.
 
 ## Efeitos colaterais
