@@ -23,7 +23,7 @@ Após o termino de uma das opções principais, o sistema volta ao menu.
 ## Pré-condição
 O termino de uma das opções principais.
 
-##Pós-condição
+## Pós-condição
 O sistema irá retornar ao menu.
 
 ## Efeitos colaterais
