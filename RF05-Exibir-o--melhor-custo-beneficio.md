@@ -23,7 +23,7 @@ Ao calcular a opção de mais custo beneficio, deve exibir o resultado para o us
 ## Pré-condição
 Deve ser digitado o preço da gasolina e do etanol.
 
-##Pós-condição
+## Pós-condição
 O sistema irá retornar ao menu.
 
 ## Efeitos colaterais
