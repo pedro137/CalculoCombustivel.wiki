@@ -13,7 +13,7 @@ Este requisito é executado quando o usuário seleciona a opção 3-Sair logo ao
 ## Saída
 
 ## Destino
-Após a escolha do usuário, de acordo com o que ele escolher, o programa deve voltar para o menu ou cancelar a saida.
+Após a escolha do usuário, de acordo com o que ele escolher, o programa deve voltar para o menu ou ou encerrar o programa.
 
 ## Ação
 Ao iniciar o programa, deve ser exibida uma mensagem para o usuário digitar as opções do programa, após selecionar a opção 3-Sair, sem realizar a quebra de linha. Logo após , deve ser exibida uma mensagem para o usuário confirmar a saída, o usuário deve digitar um número inteiro, sem quebra de linha, sem seguida da tecla `ENTER`, para que seja possível cancelar ou encerrar o programa.
@@ -21,7 +21,7 @@ Ao iniciar o programa, deve ser exibida uma mensagem para o usuário digitar as 
 ## Pré-condição
 Na tela inicial deve ser digitado a opção 3-Saída.
 
-##Pós-condição
+## Pós-condição
 
 
 ## Efeitos colaterais
