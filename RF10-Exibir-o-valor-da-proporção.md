@@ -12,7 +12,7 @@ Este requisito é realizado quando acontece o calculo da proporção é feito pa
 Este requisito é executado após o usuário digitar  o K/M por livro.
 
 ## Saída
-Deve ser exibido a opção de combustível  mais custo beneficio.
+Deve ser exibido a proporção ao usuário.
 
 ## Destino
 O programa deve retornar ao menu principal.
