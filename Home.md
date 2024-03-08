@@ -1,1 +1,1 @@
-Welcome  macacopelado !
+Este programa é utilizado para verificar qual o combustível é mais vantajoso financeiramente ao cliente abastecer o seu carro. Ele foi desenvolvido pelos discentes, Pedro Henrique Falcheti Alves e Gabriel Mendes Albuquerque, do curso superior de Tecnologia em Análise e Desenvolvimento de Sistemas do Instituto Federal de São Paulo, campus Barretos.
